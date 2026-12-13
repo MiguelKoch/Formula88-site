@@ -135,7 +135,8 @@
       "duration": "15 min",
       "surface": "Seco",
       "hasResults": true,
-      "sheet": "assets/img/folhas/2027-baltar.jpg"
+      "sheet": "assets/img/folhas/2027-baltar.jpg",
+      "hasReplay": true
     }
   ]
 }
