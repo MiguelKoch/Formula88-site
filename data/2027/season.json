@@ -94,6 +94,10 @@
     {
       "id": "luis-silva",
       "name": "Luis Silva"
+    },
+    {
+      "id": "joao-costa",
+      "name": "João Costa"
     }
   ],
   "teams": [],
@@ -121,6 +125,16 @@
       "hasResults": true,
       "sheet": "assets/img/folhas/2027-kivi.jpg",
       "hasReplay": true
+    },
+    {
+      "id": "baltar",
+      "name": "Baltar",
+      "track": "Kartódromo de Baltar",
+      "date": "2026-12-13",
+      "karts": "390cc",
+      "surface": "Seco",
+      "hasResults": true,
+      "sheet": "assets/img/folhas/2027-baltar.jpg"
     }
   ]
 }

@@ -1,0 +1,76 @@
+{
+  "race": "baltar",
+  "fastestLap": "bruno-silva",
+  "note": "Grelha invertida pela classificação do campeonato (estreantes à frente).",
+  "results": [
+    {
+      "driver": "pedro-gomes",
+      "pos": 1,
+      "grid": 6,
+      "bestLap": "1:06.353"
+    },
+    {
+      "driver": "bruno-silva",
+      "pos": 2,
+      "grid": 10,
+      "gap": "+0.714",
+      "bestLap": "1:06.279"
+    },
+    {
+      "driver": "hugo-oliveira",
+      "pos": 3,
+      "grid": 5,
+      "gap": "+3.461",
+      "bestLap": "1:06.344"
+    },
+    {
+      "driver": "fabio-oliveira",
+      "pos": 4,
+      "grid": 7,
+      "gap": "+7.224",
+      "bestLap": "1:06.633"
+    },
+    {
+      "driver": "sergio-machado",
+      "pos": 5,
+      "grid": 9,
+      "gap": "+12.085",
+      "bestLap": "1:07.021"
+    },
+    {
+      "driver": "daniel-marques",
+      "pos": 6,
+      "grid": 3,
+      "gap": "+13.828",
+      "bestLap": "1:07.422"
+    },
+    {
+      "driver": "miguel-carmo",
+      "pos": 7,
+      "grid": 8,
+      "gap": "+16.150",
+      "bestLap": "1:07.590"
+    },
+    {
+      "driver": "joao-costa",
+      "pos": 8,
+      "grid": 1,
+      "gap": "+21.455",
+      "bestLap": "1:07.323"
+    },
+    {
+      "driver": "hugo-pina",
+      "pos": 9,
+      "grid": 4,
+      "gap": "+28.434",
+      "bestLap": "1:07.916"
+    },
+    {
+      "driver": "luis-silva",
+      "pos": 10,
+      "grid": 2,
+      "gap": "+38.862",
+      "bestLap": "1:07.833"
+    }
+  ]
+}
